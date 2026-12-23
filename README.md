@@ -37,3 +37,20 @@ Final-year team project, B.Tech CSE (Cybersecurity), B S Abdur Rahman Crescent I
 
 Mohamed Kaif — Aspiring SOC Analyst L1, Dubai
 LinkedIn: https://linkedin.com/in/mohamed-kaifs
+
+
+## Screenshots
+
+![Screenshot 1](screenshots/WhatsApp_Image_2026-12-23_at_7.21.50_PM.jpeg)
+
+![Screenshot 2](screenshots/WhatsApp_Image_2026-12-23_at_7.21.50_PM__1.jpeg)
+
+![Screenshot 3](screenshots/WhatsApp_Image_2026-12-23_at_7.21.51_PM.jpeg)
+
+![Screenshot 4](screenshots/WhatsApp_Image_2026-12-23_at_7.21.51_PM__1.jpeg)
+
+![Screenshot 5](screenshots/WhatsApp_Image_2026-12-23_at_7.21.51_PM__2.jpeg)
+
+![Screenshot 6](screenshots/WhatsApp_Image_2026-12-23_at_7.21.52_PM.jpeg)
+
+![Screenshot 7](screenshots/WhatsApp_Image_2026-12-23_at_7.21.52_PM__1.jpeg)
