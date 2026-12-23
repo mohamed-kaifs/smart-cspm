@@ -37,3 +37,19 @@ Final-year team project, B.Tech CSE (Cybersecurity), B S Abdur Rahman Crescent I
 
 Mohamed Kaif — Aspiring SOC Analyst L1, Dubai
 LinkedIn: https://linkedin.com/in/mohamed-kaifs
+
+## Screenshots
+
+![Smart CSPM screenshot 1](screenshots/page-1.png)
+
+![Smart CSPM screenshot 2](screenshots/page-2.png)
+
+![Smart CSPM screenshot 3](screenshots/page-3.png)
+
+![Smart CSPM screenshot 4](screenshots/page-4.png)
+
+![Smart CSPM screenshot 5](screenshots/page-5.png)
+
+![Smart CSPM screenshot 6](screenshots/page-6.png)
+
+![Smart CSPM screenshot 7](screenshots/page-7.png)
